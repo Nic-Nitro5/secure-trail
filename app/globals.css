@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* TODO: Create a brand or theme for the application */
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
